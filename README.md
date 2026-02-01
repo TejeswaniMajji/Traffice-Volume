@@ -212,8 +212,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **TejeswaniMajji**
 
-- 🌐 Portfolio: [yourportfolio.com](https://tejeswanimajji.in)
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/tejeswani-majji/)
+- 🌐 Portfolio: [tejeswanimajji.in](https://tejeswanimajji.in)
+- 💼 LinkedIn: [linkedin.com/in/tejeswanimajji](https://linkedin.com/in/tejeswani-majji/)
 - 🐙 GitHub: [@TejeswaniMajji](https://github.com/tejeswanimajji)
 - 📧 Email: tejeswanimajji1@gmail.com
 
@@ -221,7 +221,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Acknowledgments
 
-- Dataset source: [Add source if publicly available]
 - Inspired by real-world traffic management challenges
 - Built as part of data science portfolio projects
 
